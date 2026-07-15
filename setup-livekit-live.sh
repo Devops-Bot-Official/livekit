@@ -137,3 +137,4 @@ echo "LiveKit ${NODE_ROLE} node configured."
 $SUDO docker compose ps
 curl -fsSI "https://${DOMAIN}" | head -n 1 || true
 echo "Logs: cd ${LIVEKIT_DIR} && sudo docker compose logs -f"
+
